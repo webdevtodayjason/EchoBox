@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# Generated audio files (can be large)
+outputs/*.wav
+outputs/*.mp3
+
+# Voice clones (contain personal audio)
+voice_clones/*.wav
+voice_clones/*.json
+
+# Keep the directories
+!outputs/.gitkeep
+!voice_clones/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log

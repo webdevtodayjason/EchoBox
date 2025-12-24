@@ -1,0 +1,5 @@
+chatterbox-tts
+streamlit>=1.28.0
+torchaudio
+torch
+pydub
