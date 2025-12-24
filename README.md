@@ -1,6 +1,6 @@
-# Chatterbox Voice Studio
+# EchoBox
 
-A Streamlit-based voice cloning and text-to-speech application powered by [Chatterbox TTS](https://huggingface.co/ResembleAI/chatterbox) from Resemble AI.
+Voice cloning and text-to-speech studio powered by [Chatterbox TTS](https://huggingface.co/ResembleAI/chatterbox) from Resemble AI. Clone any voice from a 10-second sample, add expressive sounds like laughs and coughs, and generate natural speech.
 
 ## Features
 

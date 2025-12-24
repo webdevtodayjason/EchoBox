@@ -7,7 +7,7 @@ from datetime import datetime
 
 # Page config
 st.set_page_config(
-    page_title="Chatterbox Voice Studio",
+    page_title="EchoBox",
     page_icon="🎙️",
     layout="wide"
 )
@@ -129,7 +129,7 @@ def insert_tag(tag):
 
 
 # Main UI
-st.title("🎙️ Chatterbox Voice Studio")
+st.title("🎙️ EchoBox")
 st.markdown("Voice cloning and text-to-speech with emotional expressions")
 
 # Sidebar for voice management
